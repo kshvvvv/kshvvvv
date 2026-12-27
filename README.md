@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Keshav — preparing for JEE, building Axiom" width="100%">
+  <img src="assets/banner-dark.svg" alt="kshvvvv — preparing for JEE, building Axiom" width="100%">
 </picture>
 
 <picture>
@@ -58,7 +58,7 @@ The app I use to run my own prep, and the project I'm pouring most of my time in
 
 ## Connect
 
-[`GitHub · kshvvvv`](https://github.com/kshvvvv) [`LinkedIn · Keshav Singh`](https://www.linkedin.com/in/keshav-singh-28334941a) [`X · @Kesgac_x`](https://x.com/Kesgac_x)
+[`GitHub · kshvvvv`](https://github.com/kshvvvv) [`LinkedIn · profile`](https://www.linkedin.com/in/keshav-singh-28334941a) [`X · @kshvvvvvv`](https://x.com/kshvvvvvv)
 
 ---
 
